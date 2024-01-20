@@ -10,6 +10,8 @@
 <img src="https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/d828b636-c71b-4443-94f2-7aa8641e0730" width="300" height="300">
 </p>
 
+***
+
 * **Riesgo:** Probabilidad de que una amenaza explote una vulnerabilidad causando daño.
 * **MFA (Autenticación Multifactor):** Método de seguridad que requiere múltiples formas de verificación.
 * **Vulnerabilidad:** Debilidad en un sistema que puede ser explotada por una amenaza.
@@ -19,6 +21,8 @@
 <p align="center">
 <img src="https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/7d807b0a-574c-4e47-bc9f-9aae6199c9f0" width="300" height="300">
 </p>
+
+***
 
 ### Tipos de Hackers
 > * **Black Hats:** Hackers con intenciones maliciosas, violan la seguridad por beneficio personal o daño.
