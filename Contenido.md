@@ -1,7 +1,5 @@
-## Fecha de la clase: 20/01/2024
-### Tarea #995
-
-### Conceptos Básicos de Seguridad
+# Fecha de la clase: 20/01/2024
+## Tarea #995 - Conceptos Básicos de Seguridad
 ### Triada CIA
 > 1. **Confidencialidad:** Garantiza que la información es accesible solo para aquellos autorizados a verla. Se protege mediante contraseñas, cifrado, y control de acceso.
 
