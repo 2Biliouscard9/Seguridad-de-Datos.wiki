@@ -37,3 +37,22 @@
 <p align="center">
 <img src="https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/08a72dea-6650-4d8f-838b-3c78b0b5e440" width="300" height="300">
 </p>
+
+# Fecha de la clase: 23/01/2024
+
+Hack Value: It is the notion among hacker that something is worth doing or is interesting.
+
+Target of Evaluation: An IT system, product, or component that is identified/subjected to a required security evaluation.
+
+Exploit: A defined way to breach the security of an IT system 
+
+Builtwith página para ver información a detalles de ciertas direcciones de red.
+
+Exploit: A defined way to breach the security of an IT system through vulnerability.
+
+Zero-Day Attack: An attack that exploits computer application vulnerabilities before the software developer releases a patch for the vulnerability.
+
+Vulnerability: Existence of a weakness, design, or implementation error that can lead to an unexpected and undesirable event compromising the security of the system.
+
+Daisy Chaining: Hacker who get away with database theft usually complete their task, then backtrack to cover their tracks by destroying logs, etc.
+Sex0
