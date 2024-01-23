@@ -44,10 +44,6 @@ Hack Value: It is the notion among hacker that something is worth doing or is in
 
 Target of Evaluation: An IT system, product, or component that is identified/subjected to a required security evaluation.
 
-Exploit: A defined way to breach the security of an IT system 
-
-Builtwith página para ver información a detalles de ciertas direcciones de red.
-
 Exploit: A defined way to breach the security of an IT system through vulnerability.
 
 Zero-Day Attack: An attack that exploits computer application vulnerabilities before the software developer releases a patch for the vulnerability.
@@ -55,4 +51,18 @@ Zero-Day Attack: An attack that exploits computer application vulnerabilities be
 Vulnerability: Existence of a weakness, design, or implementation error that can lead to an unexpected and undesirable event compromising the security of the system.
 
 Daisy Chaining: Hacker who get away with database theft usually complete their task, then backtrack to cover their tracks by destroying logs, etc.
-Sex0
+
+Builtwith página para ver información a detalles de ciertas direcciones de red.
+
+SIEMS
+
+IDS VS IPS
+
+Línea de tiempo
+Confidentiality > Integrity > Availability > Authenticity > Non-Repudiation > Sujeto. 
+
+# Vectores de Ataque
+
+Son aquellos orígenes o escenarios en donde tu sistema está expuesto. 
+
+Sistema de información >
