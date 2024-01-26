@@ -69,3 +69,9 @@ Sistema de información >
 Network Threats > Host Threats > Application Threats 
 
 Fork Bomb
+
+Caja Negra
+
+Caja Blanca
+
+Caja Gris
