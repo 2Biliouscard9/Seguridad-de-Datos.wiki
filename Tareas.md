@@ -483,3 +483,24 @@ while True:
     client_handler.start()
 ```
 
+## Ejemplo de Cliente de Socket UDP en Python
+
+Este código muestra cómo crear un cliente de socket UDP básico en Python. Está configurado para enviar datos a un servidor local en el puerto 80 y esperar una respuesta. Este es un ejemplo simple de cómo se pueden usar sockets UDP para la comunicación de red en Python.
+
+```python
+import socket
+
+target_host = "127.0.0.1"
+target_port = 80
+
+# create a socket object
+client = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+
+# send some data
+client.sendto("AAABBBCCC", (target_host, target_port))
+
+# receive some data
+data, addr = client.recvfrom(4096)
+
+print data
+```
