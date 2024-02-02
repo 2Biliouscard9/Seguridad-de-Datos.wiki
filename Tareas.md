@@ -233,3 +233,7 @@ def client_handler(client_socket):
 			client_socket.send(response)
 
 main ()
+
+
+https://github.com/2Biliouscard9/Seguridad-de-Datos/blob/main/Portafolio%20de%20Evidencia/Tarea%23994.png
+# [Tarea#998.png](https://github.com/2Biliouscard9/Seguridad-de-Datos/blob/main/Portafolio%20de%20Evidencia/Tarea%23998.png)
