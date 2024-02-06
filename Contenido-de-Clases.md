@@ -77,3 +77,21 @@ Caja Blanca
 Caja Gris
 
 ***
+
+#06/02/2024
+
+- OSI Model
+- Aplicacion: HTML, SMTP, FTP
+- Presentación: XML, JSON, XLS, TXT
+- Sesion: Maneja las sesiones
+- Transporte: Ports
+- Red: Ip, Routers
+- Enlace de datos: MAC Address, Switches
+- Fisica: Medio, NIC, HUB
+
+3 Tipos de Trafico:
+- Unicast: 1 a 1
+- Broadcast: 1 a varios
+- Multicast: 
+
+Mac Spooting
