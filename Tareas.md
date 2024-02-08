@@ -1,16 +1,34 @@
-# [Tarea#998.png](https://github.com/2Biliouscard9/Seguridad-de-Datos/blob/main/Portafolio%20de%20Evidencia/Tarea%23998.png)
-## Crear repositorio para portafolio de evidencias. 
-![image](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/e0004add-b909-4ac1-bdf7-8e4a8a45f74a)
+# Wiki de Seguridad Informática
 
-# [Tarea#994.png](https://github.com/2Biliouscard9/Seguridad-de-Datos/blob/main/Portafolio%20de%20Evidencia/Tarea%23994.png)
-## Instalar Parrotsec
-![image](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/d31e4cd7-9768-4221-9b45-6e8712c06edf)
+## Tareas y Actividades
 
-# [Tarea#988](https://github.com/2Biliouscard9/Seguridad-de-Datos/tree/main/Portafolio%20de%20Evidencia/Tarea%23988)
-## Transcribir los primeros 5 scripts del libro Black Hat Python for Pentesters y subirlos a su repositorio de tareas.
-### 1. netcap.py - Código para Herramienta de Red BHP
+### Tarea #998 - Crear Repositorio para Portafolio de Evidencias
 
-Este código representa una herramienta de red básica escrita en Python. Se puede usar para escuchar en un puerto, ejecutar comandos, transferir archivos, etc.
+![Portafolio de Evidencias](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/e0004add-b909-4ac1-bdf7-8e4a8a45f74a)
+
+---
+
+### Tarea #995 - Conceptos Básicos de Seguridad
+
+#### Triada CIA
+
+1. **Confidencialidad:** Garantiza que la información es accesible solo para aquellos autorizados a verla. Se protege mediante contraseñas, cifrado, y control de acceso.
+2. **Integridad:** Asegura que la información sea precisa y completa, y que no ha sido modificada de manera no autorizada.
+3. **Disponibilidad:** Se refiere a que la información esté disponible y accesible para los usuarios autorizados cuando la necesiten.
+
+---
+
+### Tarea #994 - Instalar Parrotsec
+
+![Instalación de Parrotsec](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/d31e4cd7-9768-4221-9b45-6e8712c06edf)
+
+---
+
+### Tarea #988 - Transcribir Scripts de Black Hat Python para Pentesters
+
+#### 1. netcap.py - Herramienta de Red BHP
+
+Descripción: Herramienta de red básica escrita en Python. Permite escuchar en un puerto, ejecutar comandos, transferir archivos, etc.
 
 ```python
 import sys
@@ -236,7 +254,7 @@ def client_handler(client_socket):
 
 main ()
 ```
-### 2. tcpclient.py - Ejemplo de Cliente de Socket en Python
+#### 2. tcpclient.py - Ejemplo de Cliente de Socket en Python
 
 El siguiente es un ejemplo de cómo crear un cliente de socket en Python para conectarse a un servidor web (en este caso, www.google.com) en el puerto 80 y realizar una solicitud HTTP simple. Este código es un ejemplo básico de interacción de red utilizando sockets en Python.
 
@@ -260,7 +278,7 @@ response = client.recv(4096)
 
 print response
 ```
-### 3. tcpproxy.py - TCP Proxy Script en Python
+#### 3. tcpproxy.py - TCP Proxy Script en Python
 
 Este script es un ejemplo de un proxy TCP implementado en Python. Puede ser utilizado para interceptar y modificar el tráfico de red entre un cliente y un servidor. Es útil para fines de depuración y análisis de red.
 
@@ -440,7 +458,7 @@ def response_handler(buffer):
 	return buffer
 ```
 
-### 4. tcpserver.py - Ejemplo de Servidor de Sockets en Python
+#### 4. tcpserver.py - Ejemplo de Servidor de Sockets en Python
 
 Este código muestra cómo configurar un servidor de sockets básico en Python. El servidor escucha en el puerto 9999 y acepta conexiones entrantes. Para cada cliente que se conecta, el servidor recibe un mensaje, imprime el mensaje y luego responde con un "ACK" antes de cerrar la conexión. Este es un ejemplo simple para demostrar la creación de un servidor de sockets y la gestión de clientes en Python.
 
@@ -483,7 +501,7 @@ while True:
     client_handler.start()
 ```
 
-### 5. udpclient.py - Ejemplo de Cliente de Socket UDP en Python
+#### 5. udpclient.py - Ejemplo de Cliente de Socket UDP en Python
 
 Este código muestra cómo crear un cliente de socket UDP básico en Python. Está configurado para enviar datos a un servidor local en el puerto 80 y esperar una respuesta. Este es un ejemplo simple de cómo se pueden usar sockets UDP para la comunicación de red en Python.
 
