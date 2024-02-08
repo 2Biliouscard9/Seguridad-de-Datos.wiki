@@ -24,23 +24,23 @@
 
 ---
 ### Tarea #990 
-- Instalar Vagrant
+- #### Instalar Vagrant
 
 ![image](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/0a6c70a0-e5b4-4bdf-911d-fa00806de0fc)
 
-- Instalar VirtualBox
+- #### Instalar VirtualBox
 
 ![image](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/0549c727-459e-4fef-b5bc-8e967fcdd7ac)
 
-- Instalar Python
+- #### Instalar Python
 
 ![image](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/f51024e5-826b-43a1-a6e3-c4640ab9a0d5)
 
-- Instalar Wireshark
+- #### Instalar Wireshark
 
 ![image](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/55f3dfb8-7454-4459-b8f2-c5bc7ece4af4)
 
-- Instalar Docker Desktop
+- #### Instalar Docker Desktop
 
 ![image](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/7d0a0d46-6959-4a17-9520-ac45f72e2bfd)
 
