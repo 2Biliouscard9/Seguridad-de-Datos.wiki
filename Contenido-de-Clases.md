@@ -107,3 +107,51 @@ Son aquellos orígenes o escenarios en donde tu sistema está expuesto.
 - **Caja Negra:** Método de prueba en el que el evaluador no tiene conocimiento interno del sistema.
 - **Caja Blanca:** Método de prueba en el que el evaluador tiene conocimiento completo del sistema.
 - **Caja Gris:** Método de prueba que es una combinación de Caja Negra y Caja Blanca.
+
+---
+# 16/02/2024
+
+Stack de stp y modelo OSI:
+
+En la capa física tenemos las NIC que son las capas network
+
+
+netstat: código para verificar o saber mis puertos abiertos o expuestos en mi equipo de forma local.
+nmap: nos permite conocer de forma remota saber los puertos abiertos de un equipo de forma remota
+
+nmap 127.0.0.1 -> va a escanear los puertos mas bajitos (0 - 1024)
+nmap -p hostname -> va a escanear todos los puertos
+
+scanme.map.org
+
+## Las fases del Pentesting (Offensive Security)
+- BlackBox
+- WhiteBox
+- GrayBox
+- Internal
+- External
+
+Reconocimiento (Footprinting)
+Escaneo (nmap)
+- LUA 
+- Instalar metasploitable2
+- The Hacker PlayBook 2 (THP2)
+- pkg install nmap
+Ganar Acceso
+Preservar Acceso
+Cubrir tus huellas
+
+Cómo tener una contraseña segura
+- A_Z
+- a_z
+- Caracteres Especiales
+- Longitud de 13
+- Historial
+
+Password Manager
+shodan.io
+OSINT TOOLS
+
+Herramientas para Reconocimiento
+- crawlers
+- demo
