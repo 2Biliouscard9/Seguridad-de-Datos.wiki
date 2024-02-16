@@ -132,11 +132,18 @@ scanme.map.org
 - External
 
 Reconocimiento (Footprinting)
-Escaneo (nmap)
+Escaneo (nmap) (Vulnerability Management)
 - LUA 
 - Instalar metasploitable2
 - The Hacker PlayBook 2 (THP2)
 - pkg install nmap
+
+-sv
+nmap scanme.nmap.org
+ssh22 6.6
+http80 apache 2.4
+->9929
+
 Ganar Acceso
 Preservar Acceso
 Cubrir tus huellas
