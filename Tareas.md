@@ -543,3 +543,10 @@ data, addr = client.recvfrom(4096)
 
 print data
 ```
+---
+### Tarea #985 - Realizar los ejercicios de SQLInjection de https://portswigger.net/web-security/sql-injection
+![SQL Injection 1](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/d1a1b937-f595-448f-aeb2-4fd05e4d7a0c)
+![SQL Injection 2](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/97b07542-9fc4-48ee-86ab-9b6f67dc82a3)
+![SQL Injection 3](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/9f3f450b-e7f6-46fd-8b9d-503103ded85f)
+![SQL Injection 4](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/c97ca0ea-8613-4b68-8891-b033d47a6527)
+
