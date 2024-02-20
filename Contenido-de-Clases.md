@@ -124,10 +124,28 @@ nmap -p hostname -> va a escanear todos los puertos
 
 scanme.map.org
 
-## Las fases del Pentesting (Offensive Security)
-- BlackBox
-- WhiteBox
-- GrayBox
+## Pentesting (Offensive Security)
+
+El Pentesting es un test de penetración que valora los posibles fallos de seguridad informática que puede tener un sistema y qué alcance tienen dichos fallos. Es el resultado de unir dos conceptos: penetration y testing. 
+
+El proceso consiste en simular un ataque cibernético a la organización que se somete al test para intentar romper y sobrepasar sus sistemas de seguridad.
+
+Los resultados obtenidos se trasladan a un informe que será entregado a la empresa para que con ello puedan implementar mejoras y reforzar su ciberseguridad.
+
+Es un sistema muy eficaz para evaluar el nivel de eficiencia que tienen las defensas de la empresa y aumentar su seguridad.
+
+- BlackBox: en esta prueba el testeador realiza sus análisis completamente a ciegas, es decir, sin contar con información de ningún tipo sobre el sistema a evaluar. Por tanto el ataque lo realizará como si lo hiciera alguien totalmente ajeno a la empresa.
+- WhiteBox: en este tipo de prueba el testeador conoce todos los datos del sistema a evaluar (las contraseñas, firewalls o IPs del sistema informático, entre otros). Por tanto, el ataque se simula como si fuese realizado por alguien de dentro, es decir, alguien que forma parte de la empresa. 
+- GrayBox: esta prueba es un intermedio o mezcla de las dos anteriores. En este caso el testeador contará con algo de información a la hora de realizar el test, aunque sigue siendo un buen simulacro de ataque ajeno al sistema.
+
+## Las cinco fases del Pentesting son: 
+
+1. Recopilación y planificación.
+1. Análisis de vulnerabilidades.
+1. Modelado de amenazas.
+1. Explotación del sistema.
+1. Elaboración de los informes.
+
 - Internal
 - External
 
@@ -162,3 +180,18 @@ OSINT TOOLS
 Herramientas para Reconocimiento
 - crawlers
 - demo
+
+---
+# Clase 20/02/2024
+
+## Aws Api Secuity
+* EC2
+* S3
+* EKS
+* Dynamo
+* Lambda
+
+- clloudwatch
+- cloudwatch
+- cloudtrail
+VPC Flowlogs
