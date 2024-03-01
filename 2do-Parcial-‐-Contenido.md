@@ -70,3 +70,20 @@ Economías de escala -> Ahorros -> Factura
 # Conceptos Claves
 - Escalabilidad: que tu sistema puede crecer como tu lo configures
 - Elasticidad: lo mismo que escalabilidad, pero puede modificar si usar mas recursos o menos,
+
+----
+## Security design principles
+
+1er principio: El de menor privilegio
+2do principio: Habilitar la tracibilidad
+3er principio: Asegura todas las capas
+4to principio: Seguridad automatizada
+5to principio: Proteger los datos en transito y en descanso
+6to principio: Prepararte para eventos de Seguridad
+7mo principio: Minimizar la oleada de ataque
+
+----
+## Modelo de responsabilidad compartida
+
+La responsabilidad del clientes es la seguridad en la nube
+La responsabilidad de AWS es la seguridad de la nube
