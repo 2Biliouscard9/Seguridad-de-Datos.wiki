@@ -87,3 +87,16 @@ Economías de escala -> Ahorros -> Factura
 
 La responsabilidad del clientes es la seguridad en la nube
 La responsabilidad de AWS es la seguridad de la nube
+
+---
+# Clase del 19/03/2024
+
+## Conceptos
+
+1. Deauth: Un ataque de deautenticación Wi-Fi es un tipo de ataque de denegación de servicio que tiene como objetivo la comunicación entre un usuario y un punto de acceso inalámbrico Wi-Fi.
+
+2. IDS/IPS:
+
+3. WIPS:
+
+https://github.com/mmMikeKn/ESP32-WiFi-tool
