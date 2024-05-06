@@ -21,5 +21,5 @@
 - Si la explotación tiene éxito, deberías obtener acceso al sistema Metasploitable como usuario root y poder ejecutar comandos como ls.
 
 
-### Wazuh
+## Wazuh
 ![Wazuh practica](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/e628686f-0122-4545-8d83-b43e1a838c0e)
