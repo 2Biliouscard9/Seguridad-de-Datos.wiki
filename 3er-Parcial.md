@@ -102,6 +102,9 @@ Vamos a configurar las reglas del cortafuegos en el siguiente paso.
 ---
 ![UTM2](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/64125ee3-1cd8-4b99-ae0f-5ee599ee051f)
 
+![UTM Definitivo](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/92095888-717b-407e-83be-91b300419bb0)
+
+
 ## Resumen
 
 En esta guía, se hizo lo siguiente:
