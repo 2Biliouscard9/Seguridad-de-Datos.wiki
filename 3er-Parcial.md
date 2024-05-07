@@ -99,8 +99,8 @@ Vamos a configurar las reglas del cortafuegos en el siguiente paso.
 
 1. Puedes revisar los registros de tráfico en pfSense y verificar si las reglas están funcionando correctamente.
 2. Ve a **Status > System Logs > Firewall**.
-
 ---
+![UTM2](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/64125ee3-1cd8-4b99-ae0f-5ee599ee051f)
 
 ## Resumen
 
