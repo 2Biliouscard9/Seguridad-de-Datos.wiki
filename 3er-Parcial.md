@@ -1,4 +1,4 @@
-## Pasos para aprovecharnos sobre la vulnerabilidad en un servicio (Puerto 5900) de Metasploitable2
+# Pasos para aprovecharnos sobre la vulnerabilidad en un servicio (Puerto 5900) de Metasploitable2
 
 *Paso 1: Identificar la dirección IP de Metasploitable*
 
@@ -21,7 +21,7 @@
 - Si la explotación tiene éxito, deberías obtener acceso al sistema Metasploitable como usuario root y poder ejecutar comandos como ls.
 
 
-## Wazuh
+# Wazuh
 ![Wazuh practica](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/e628686f-0122-4545-8d83-b43e1a838c0e)
 
 # Guía para Configurar un UTM con Metasploitable 2
@@ -104,11 +104,11 @@ Vamos a configurar las reglas del cortafuegos en el siguiente paso.
 
 ## Resumen
 
-En esta guía, has:
+En esta guía, se hizo lo siguiente:
 
 1. Seleccionado un UTM.
 2. Instalado y configurado pfSense.
-3. Creado reglas de firewall para los servicios de Metasploitable 2.
-4. Probado y verificado las reglas.
+3. Creando reglas de firewall para los servicios de Metasploitable 2.
+4. Probado y verificación de las reglas.
 
 Espero que esta guía te sea útil. Si necesitas más detalles o si deseas explorar otros UTM, estaré aquí para ayudar.
