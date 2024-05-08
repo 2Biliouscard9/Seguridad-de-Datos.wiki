@@ -104,14 +104,3 @@ Vamos a configurar las reglas del cortafuegos en el siguiente paso.
 
 ![UTM Definitivo](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/92095888-717b-407e-83be-91b300419bb0)
 
-
-## Resumen
-
-En esta guía, se hizo lo siguiente:
-
-1. Seleccionado un UTM.
-2. Instalado y configurado pfSense.
-3. Creando reglas de firewall para los servicios de Metasploitable 2.
-4. Probado y verificación de las reglas.
-
-Espero que esta guía te sea útil. Si necesitas más detalles o si deseas explorar otros UTM, estaré aquí para ayudar.
