@@ -1,4 +1,4 @@
-# Pasos para aprovecharnos sobre la vulnerabilidad en un servicio (Puerto 5900) de Metasploitable2 (Tarea #981)
+# Tarea #981 Presentar una PoC del MS2 (Puerto 5900)
 
 *Paso 1: Identificar la dirección IP de Metasploitable*
 
@@ -21,10 +21,10 @@
 - Si la explotación tiene éxito, deberías obtener acceso al sistema Metasploitable como usuario root y poder ejecutar comandos como ls.
 
 
-# Wazuh
+# Tarea #983 Realizar el hardening de un CentOS7 y validar su configuracion de seguridad con Wazuh
 ![Wazuh practica](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/e628686f-0122-4545-8d83-b43e1a838c0e)
 
-# Guía para Configurar un UTM con Metasploitable 2
+# Tarea #982 Instalar un UTM y configurar el firewall creando una regla por cada servicio en el MS2
 
 ## Paso 1: Elegir un UTM
 
@@ -104,3 +104,6 @@ Vamos a configurar las reglas del cortafuegos en el siguiente paso.
 
 ![UTM Definitivo](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/92095888-717b-407e-83be-91b300419bb0)
 
+# Tarea#984 Respondiendo el Formulario de Wazuh
+
+![image](https://github.com/2Biliouscard9/Seguridad-de-Datos/assets/79061389/255e23c7-0084-4715-a059-016cca76e7c8)
